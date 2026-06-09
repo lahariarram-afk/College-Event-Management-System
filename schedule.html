@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Events - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark  sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="event.html">
+                            Events
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="reg.html">
+                            Registration
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item ms-2">
+
+                        <a href="Registration.html" class="btn btn-light text-primary fw-bold">
+
+                            Register Now
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+    <div class="container py-5">
+        <h2 class="text-center text-primary mb-4">Event Schedule</h2>
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Technical Quiz</td>
+                    <td>CM Block</td>
+                </tr>
+                <tr>
+                    <td>12:00 PM</td>
+                    <td>Hackathon</td>
+                    <td>CM Block</td>
+                </tr>
+                <tr>
+                    <td>2:00 PM</td>
+                    <td>Poster Presentation</td>
+                    <td>PG Block</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer id="footer-s">
+
+        <p>© 2026 CVR College of Engineering</p>
+
+        <p>
+            Instagram | YouTube | LinkedIn
+        </p>
+
+    </footer>
+
+    <script>
+        function toggleDarkMode() {
+
+            document.body.classList.toggle("bg-dark");
+            document.body.classList.toggle("text-light");
+
+        }
+    </script>
+
+</body>
